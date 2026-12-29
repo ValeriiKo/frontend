@@ -1,0 +1,152 @@
+[
+  {
+    "name": "Шмелев Алексей Юрьевич",
+    "path": "/doctors/shmelev/",
+    "photo": "/upload/resize_cache/iblock/127/453_610_1/24o1rphmd3rnjem2vkok63cqzaox7e36.png",
+    "specialty": "Врач-онколог (химиотерапевт), уролог, онколог-уролог. Главный исследователь КИ.",
+    "experience": "16 лет",
+    "price": "3 500 ₽",
+    "booking": "https://booking.medflex.ru/?user=5934b5c1755761363e15a5d44cea497f&employeeId=783748&source=4",
+    "local_photo": "assets/doctor-0.png"
+  },
+  {
+    "name": "Хусаинов Руслан Халилович",
+    "path": "/doctors/khusainov/",
+    "photo": "/upload/resize_cache/iblock/946/453_610_1/22iittgtfxmjs3vmvqwidmd9es2e5abh.png",
+    "specialty": "Терапия. Ультразвуковая диагностика. Главный исследователь КИ.",
+    "experience": "14 лет",
+    "price": "3 000 ₽",
+    "booking": "https://booking.medflex.ru/?user=5934b5c1755761363e15a5d44cea497f&employeeId=472449&source=4",
+    "local_photo": "assets/doctor-1.png"
+  },
+  {
+    "name": "Обоёнкова Анна Сергеевна",
+    "path": "/doctors/oboyenkova-anna-sergeevna/",
+    "photo": "/upload/resize_cache/iblock/85a/453_610_1/7gmqs02km3st1mz04x1yver5c01m2jw5.png",
+    "specialty": "Врач- терапевт. Нефролог. Главный врач.",
+    "experience": "15 лет",
+    "price": "3 000 ₽",
+    "booking": "https://booking.medflex.ru/?user=5934b5c1755761363e15a5d44cea497f&employeeId=1284463&source=4",
+    "local_photo": "assets/doctor-2.png"
+  },
+  {
+    "name": "Тецкий Руслан Владимирович",
+    "path": "/doctors/tetskiy-ruslan-vladimirovich/",
+    "photo": "/upload/resize_cache/iblock/933/453_610_1/v7abd530je7iw0aqwzzw7eq3n48w3b6n.png",
+    "specialty": "Акушерство и гинекология. УЗИ в гинекологии.",
+    "experience": "22 года",
+    "price": "3 000 ₽",
+    "booking": "https://booking.medflex.ru/?user=5934b5c1755761363e15a5d44cea497f&employeeId=954041&source=4",
+    "local_photo": "assets/doctor-3.png"
+  },
+  {
+    "name": "Могильная Варвара Ивановна",
+    "path": "/doctors/mogilnaya/",
+    "photo": "/upload/resize_cache/iblock/28c/453_610_1/uw714tsy0uznkjgv6y318oeym2udnmlz.png",
+    "specialty": "Врач-дерматолог, дерматовенеролог. Врач невролог. Главный исследователь КИ.",
+    "experience": "20 лет",
+    "price": "3 000 ₽",
+    "booking": "https://booking.medflex.ru/?user=5934b5c1755761363e15a5d44cea497f&employeeId=1003947&source=4",
+    "local_photo": "assets/doctor-4.png"
+  },
+  {
+    "name": "Сыропятов Виктор Александрович",
+    "path": "/doctors/syropyatov-viktor-aleksandrovich/",
+    "photo": "/upload/resize_cache/iblock/1cb/453_610_1/trtu5b9hjrpmvcnb023utcg70s4gyb45.png",
+    "specialty": "Дерматовенерология. Онкодерматология. Трихология.",
+    "experience": "20 лет",
+    "price": "3 500 ₽",
+    "booking": "https://booking.medflex.ru/?user=5934b5c1755761363e15a5d44cea497f&employeeId=537701&source=4",
+    "local_photo": "assets/doctor-5.png"
+  },
+  {
+    "name": "Сухачев Михаил Александрович",
+    "path": "/doctors/sukhachev-mikhail-aleksandrovich/",
+    "photo": "/upload/resize_cache/iblock/03a/453_610_1/idgcg1hd8ozpuhrixk490irs13zp03nl.png",
+    "specialty": "Кардиология. Терапия. Функциональная диагностика.",
+    "experience": "23 года",
+    "price": "",
+    "booking": null,
+    "local_photo": "assets/doctor-6.png"
+  },
+  {
+    "name": "Казаченко Александр Александрович",
+    "path": "/doctors/kazachenko-aleksandr-aleksandrovich/",
+    "photo": "/upload/resize_cache/iblock/54b/453_610_1/85c0hrd1nrjdi97ipawgaz7x6wvv3kz1.png",
+    "specialty": "Кардиология. Функциональная диагностика. КМН.",
+    "experience": "29 лет",
+    "price": "по запросу",
+    "booking": null,
+    "local_photo": "assets/doctor-7.png"
+  },
+  {
+    "name": "Парфентьева Марина Сергеевна",
+    "path": "/doctors/parfenteva-marina-sergeevna/",
+    "photo": "/upload/resize_cache/iblock/93b/453_610_1/z3e91el9pnsrb8489f33p9vmrpiilfsq.png",
+    "specialty": "Врач акушер-гинеколог, Врач УЗИ, гинеколог-эндокринолог",
+    "experience": "22 года",
+    "price": "3 000 ₽",
+    "booking": "https://booking.medflex.ru/?user=5934b5c1755761363e15a5d44cea497f&employeeId=680577&source=4",
+    "local_photo": "assets/doctor-8.png"
+  },
+  {
+    "name": "Елистратова Ольга Викторовна",
+    "path": "/doctors/elistratova/",
+    "photo": "/upload/resize_cache/iblock/d3c/453_610_1/gb9ev9bl4hn4qwb8ma2gzuofbdum6u2h.png",
+    "specialty": "Врач-акушер-гинеколог, гинеколог-эндокринолог. УЗИ в гинекологии",
+    "experience": "20 лет / высшая категория",
+    "price": "3 000 ₽",
+    "booking": "https://booking.medflex.ru/?user=5934b5c1755761363e15a5d44cea497f&employeeId=138568&source=4",
+    "local_photo": "assets/doctor-9.png"
+  },
+  {
+    "name": "Агишев Тимур Тохирович",
+    "path": "/doctors/agishev-timur-tokhirovich/",
+    "photo": "/upload/resize_cache/iblock/013/453_610_1/2bacz7a5y4w8tsufao25mzncf2gjbdav.png",
+    "specialty": "Врач-хирург, онколог, маммолог. Главный исследователь КИ",
+    "experience": "21 год",
+    "price": "6500",
+    "booking": null,
+    "local_photo": "assets/doctor-10.png"
+  },
+  {
+    "name": "Моисеенко Савелий Сергеевич",
+    "path": "/doctors/moiseenko/",
+    "photo": "/upload/resize_cache/iblock/184/453_610_1/kzg2n7t9r1vm3ais6nmq5funsquh7f2h.png",
+    "specialty": "Врач флеболог, сосудистый хирург (ангиохирург), терапевт",
+    "experience": "5 лет",
+    "price": "3 200 ₽",
+    "booking": "https://booking.medflex.ru/?user=5934b5c1755761363e15a5d44cea497f&employeeId=802882&source=4",
+    "local_photo": "assets/doctor-11.png"
+  },
+  {
+    "name": "Сергеев Александр Владимирович",
+    "path": "/doctors/sergeev-aleksandr-vladimirovich/",
+    "photo": "/upload/resize_cache/iblock/b34/453_610_1/9jz61dpxj9ykygzaxdle0oz9ty4i4upz.png",
+    "specialty": "Травматология-ортопедия. Клеточные методики лечения дегенеративных заболеваний суставов.",
+    "experience": "6 лет",
+    "price": "3 000 ₽",
+    "booking": "https://booking.medflex.ru/?user=5934b5c1755761363e15a5d44cea497f&employeeId=1034444&source=4",
+    "local_photo": "assets/doctor-12.png"
+  },
+  {
+    "name": "Селезнева Юлия Павловна",
+    "path": "/doctors/selezneva-yuliya-pavlovna/",
+    "photo": "/upload/resize_cache/iblock/953/453_610_1/igcddkn7b9fy1ozx7jowx2fy1314mist.png",
+    "specialty": "Врач-рефлексотерапевт. Специалист по восстановительной медицине",
+    "experience": "17 лет",
+    "price": "3000 ₽",
+    "booking": "https://booking.medflex.ru/?user=5934b5c1755761363e15a5d44cea497f&employeeId=954510&source=4",
+    "local_photo": "assets/doctor-13.png"
+  },
+  {
+    "name": "Антонова Любовь Александровна",
+    "path": "/doctors/antonova-lyubov-aleksandrovna/",
+    "photo": "/upload/resize_cache/iblock/10f/453_610_1/6wdu4io8pmi87d2yx7v8vb3o8z1revhq.png",
+    "specialty": "Врач-хирург, онколог, маммолог, врач ультразвуковой диагностики",
+    "experience": "Более 35 лет",
+    "price": "от 3500 р",
+    "booking": "https://booking.medflex.ru/?user=5934b5c1755761363e15a5d44cea497f&employeeId=69495&source=4",
+    "local_photo": "assets/doctor-14.png"
+  }
+]

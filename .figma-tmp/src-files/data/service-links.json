@@ -1,0 +1,367 @@
+{
+  "dermatologiya-i-venerologiya": [
+    [
+      "Экзема",
+      "/uslugi/vzroslym/dermatologiya-i-venerologiya/dermatologiya/ekzema/"
+    ],
+    [
+      "Псориаз",
+      "/uslugi/vzroslym/dermatologiya-i-venerologiya/dermatologiya/psoriaz/"
+    ],
+    [
+      "Кондиломы: современные методы диагностики и лечения",
+      "/uslugi/vzroslym/dermatologiya-i-venerologiya/dermatovenerologiya/kondilomy/"
+    ],
+    [
+      "Генитальный герпес",
+      "/uslugi/vzroslym/dermatologiya-i-venerologiya/dermatovenerologiya/genitalnyy-gerpes/"
+    ],
+    [
+      "Инфекции, передающиеся половым путём (хламидиоз, гонорея, трихомониаз)",
+      "/uslugi/vzroslym/dermatologiya-i-venerologiya/dermatovenerologiya/ippp/"
+    ],
+    [
+      "Лазерное удаление доброкачественных новообразований кожи",
+      "/uslugi/vzroslym/dermatologiya-i-venerologiya/dermatologiya/ludnk/"
+    ],
+    [
+      "Папилломы: ВПЧ и онкология - связь, которую нельзя игнорировать",
+      "/uslugi/vzroslym/dermatologiya-i-venerologiya/dermatologiya/papillomy/"
+    ],
+    [
+      "Алопеция: современные методики диагностики и лечения.",
+      "/uslugi/vzroslym/dermatologiya-i-venerologiya/dermatologiya/alopetsiya/"
+    ],
+    [
+      "Акне: эффективные методы лечения угревой болезни",
+      "/uslugi/vzroslym/dermatologiya-i-venerologiya/dermatologiya/akne-psoriaz-ekzema/"
+    ]
+  ],
+  "kardiologiya": [
+    [
+      "Сердечная недостаточность",
+      "/uslugi/vzroslym/kardiologiya/serdechnaya-nedostatochnost/"
+    ],
+    [
+      "Нарушения ритма (аритмии)",
+      "/uslugi/vzroslym/kardiologiya/narusheniya-ritma-aritmii/"
+    ],
+    [
+      "Ишемическая болезнь сердца",
+      "/uslugi/vzroslym/kardiologiya/ishemicheskaya-bolezn-serdtsa/"
+    ]
+  ],
+  "travmatologiya-i-ortopediya": [
+    [
+      "Прием (консультация) травматолога-ортопеда",
+      "/uslugi/vzroslym/travmatologiya-i-ortopediya/priem-konsultatsiya-travmatologa-ortopeda/"
+    ],
+    [
+      "Биоимплант сустава Bio Osteo",
+      "/uslugi/vzroslym/travmatologiya-i-ortopediya/bioimplant-sustava-bio-osteo/"
+    ],
+    [
+      "SVF-терапия (аутологичные клеточные технологии)",
+      "/uslugi/vzroslym/travmatologiya-i-ortopediya/inektsionnaya-terapiya-ambulatorno/svf-terapiya/"
+    ],
+    [
+      "Введение глюкокортикостероидов",
+      "/uslugi/vzroslym/travmatologiya-i-ortopediya/inektsionnaya-terapiya-ambulatorno/vvedenie-glyukokortikosteroidov/"
+    ],
+    [
+      "Внутрисуставное введение гиалуроновой кислоты",
+      "/uslugi/vzroslym/travmatologiya-i-ortopediya/inektsionnaya-terapiya-ambulatorno/vnutrisustavnoe-vvedenie-gialuronovoy-kisloty/"
+    ],
+    [
+      "Восстановление функции суставов",
+      "/uslugi/vzroslym/travmatologiya-i-ortopediya/vosstanovlenie-funktsii-sustavov/"
+    ],
+    [
+      "Контроль болевого синдрома",
+      "/uslugi/vzroslym/travmatologiya-i-ortopediya/kontrol-bolevogo-sindroma/"
+    ],
+    [
+      "Спортивные травмы",
+      "/uslugi/vzroslym/travmatologiya-i-ortopediya/sportivnye-travmy/"
+    ],
+    [
+      "Артрозы и артриты",
+      "/uslugi/vzroslym/travmatologiya-i-ortopediya/artrozy-i-artrity/"
+    ]
+  ],
+  "flebologiya": [
+    [
+      "ЭВЛК",
+      "/uslugi/vzroslym/flebologiya/evlk/"
+    ],
+    [
+      "Минифлебэктомия",
+      "/uslugi/vzroslym/flebologiya/miniflebektomiya/"
+    ],
+    [
+      "Склеротерапия",
+      "/uslugi/vzroslym/flebologiya/skleroterapiya/"
+    ],
+    [
+      "Варикозная болезнь, тромбозы, хроническая венозная недостаточность",
+      "/uslugi/vzroslym/flebologiya/varikoznaya-bolezn/"
+    ]
+  ],
+  "akusherstvo-ginekologiya": [
+    [
+      "Консультация гинеколога",
+      "/uslugi/vzroslym/akusherstvo-ginekologiya/konsultatsiya-ginekologa-v-sankt-peterburge/"
+    ],
+    [
+      "Ведение беременности",
+      "/uslugi/vzroslym/akusherstvo-ginekologiya/vedenie-beremenosti/"
+    ],
+    [
+      "УЗИ молочных желез",
+      "/uslugi/konsultatsii-i-lechenie/akusherstvo-ginekologiya/uzi-molochnykh-zhelez/"
+    ],
+    [
+      "УЗИ органов малого таза (УЗИ ОМТ)",
+      "/uslugi/vzroslym/akusherstvo-ginekologiya/uzi-organov-malogo-taza-uzi-omt/"
+    ],
+    [
+      "Межскрининговое УЗИ беременности",
+      "/uslugi/vzroslym/akusherstvo-ginekologiya/mezhskriningovoe-uzi-beremennosti/"
+    ],
+    [
+      "Воспалительные заболевания органов малого таза (ВЗОМТ)",
+      "/uslugi/vzroslym/akusherstvo-ginekologiya/vzomt/"
+    ],
+    [
+      "Удаление кондилом шейки матки",
+      "/uslugi/vzroslym/akusherstvo-ginekologiya/udalenie-kondilom-sheyki-matki/"
+    ],
+    [
+      "Лазерная вапоризация шейки матки",
+      "/uslugi/vzroslym/akusherstvo-ginekologiya/lazernaya-vaporizatsiya-sheyki-matki/"
+    ],
+    [
+      "Бартолинит у женщин - лечение, операция марсупиализации кисты",
+      "/uslugi/vzroslym/akusherstvo-ginekologiya/bartolinit/"
+    ],
+    [
+      "Кардиотокография плода",
+      "/uslugi/vzroslym/akusherstvo-ginekologiya/kardiotokografiya-ploda-odin-plod/"
+    ],
+    [
+      "Биопсия шейки матки",
+      "/uslugi/vzroslym/akusherstvo-ginekologiya/biopsiya-sheyki-matki/"
+    ],
+    [
+      "Введение горомонального контрацептива Импланон в мягкие ткани",
+      "/uslugi/vzroslym/akusherstvo-ginekologiya/vvedenie-goromonalnogo-kontratseptiva/"
+    ],
+    [
+      "Удаление внутриматочной спирали",
+      "/uslugi/vzroslym/akusherstvo-ginekologiya/udalenie-vnutrimatochnoy-spirali/"
+    ],
+    [
+      "Ультразвуковая гистеросальпингоскопия (проверка проходимости маточных труб)",
+      "/uslugi/vzroslym/akusherstvo-ginekologiya/ultrazvukovaya-gisterosalpingoskopiya/"
+    ],
+    [
+      "Видеокольпоскопия шейки матки",
+      "/uslugi/vzroslym/akusherstvo-ginekologiya/videokolposkopiya-sheyki-matki/"
+    ],
+    [
+      "Введение внутриматочной спирали",
+      "/uslugi/vzroslym/akusherstvo-ginekologiya/ustanovka-vnutrimatochnoy-spirali/"
+    ],
+    [
+      "УЗИ скрининг при беременности",
+      "/uslugi/vzroslym/akusherstvo-ginekologiya/uzi-skrining-pri-beremennosti/"
+    ],
+    [
+      "Скрининговое УЗИ многоплодной беременности",
+      "/uslugi/vzroslym/akusherstvo-ginekologiya/skriningovoe-uzi-mnogoplodnoy-beremennosti/"
+    ],
+    [
+      "УЗИ в ранние сроки беременности",
+      "/uslugi/vzroslym/akusherstvo-ginekologiya/uzi-v-rannie-sroki-beremennosti/"
+    ]
+  ],
+  "dnevnoy-statsionar": [],
+  "terapiya": [
+    [
+      "Хронический бронхит",
+      "/uslugi/vzroslym/terapiya/diagnostika-i-lechenie-khronicheskikh-zabolevaniy/khronicheskiy-bronkhit/"
+    ],
+    [
+      "Гастрит, язвенная болезнь",
+      "/uslugi/vzroslym/terapiya/diagnostika-i-lechenie-khronicheskikh-zabolevaniy/gastrit-yazvennaya-bolezn/"
+    ],
+    [
+      "Артериальная гипертензия",
+      "/uslugi/vzroslym/terapiya/diagnostika-i-lechenie-khronicheskikh-zabolevaniy/arterialnaya-gipertenziya/"
+    ]
+  ],
+  "endokrinologiya": [
+    [
+      "Остеопороз",
+      "/uslugi/vzroslym/endokrinologiya/osteoporoz/"
+    ],
+    [
+      "Ожирение",
+      "/uslugi/vzroslym/endokrinologiya/ozhirenie/"
+    ],
+    [
+      "Заболевания щитовидной железы (гипо- и гипертиреоз, узловые образования)",
+      "/uslugi/vzroslym/endokrinologiya/zabolevaniya-shchitovidnoy-zhelezy/"
+    ],
+    [
+      "Сахарный диабет 1-го и 2-го типа",
+      "/uslugi/vzroslym/endokrinologiya/sakharnyy-diabet/"
+    ]
+  ],
+  "spravki": [
+    [
+      "Справка в бассейн",
+      "/uslugi/vzroslym/spravki/spravka-v-basseyn/"
+    ],
+    [
+      "Больничный лист",
+      "/uslugi/vzroslym/spravki/bolnichnyy-list/"
+    ]
+  ],
+  "nevrologiya": [],
+  "manualnaya-terapiya": [],
+  "khirurgiya": [
+    [
+      "Биопсии (тонкоигольные, трепан-биопсия)",
+      "/uslugi/vzroslym/khirurgiya/biopsii-tonkoigolnye-trepan-biopsiya/"
+    ],
+    [
+      "Пункции (диагностические и лечебные)",
+      "/uslugi/vzroslym/khirurgiya/punktsii-diagnosticheskie-i-lechebnye/"
+    ],
+    [
+      "Наложение и снятие швов",
+      "/uslugi/vzroslym/khirurgiya/nalozhenie-i-snyatie-shvov/"
+    ],
+    [
+      "Перевязки и обработка ран",
+      "/uslugi/vzroslym/khirurgiya/perevyazki-i-obrabotka-ran/"
+    ],
+    [
+      "Лечение вросшего ногтя",
+      "/uslugi/vzroslym/khirurgiya/lechenie-vrosshego-nogtya/"
+    ],
+    [
+      "Вскрытие и дренирование абсцессов",
+      "/uslugi/vzroslym/khirurgiya/vskrytie-i-drenirovanie-abstsessov/"
+    ],
+    [
+      "Удаление доброкачественных новообразований кожи и подкожной клетчатки",
+      "/uslugi/vzroslym/khirurgiya/udnkipk/"
+    ]
+  ],
+  "urologiya-i-andrologiya": [
+    [
+      "Консультация уролога-андролога",
+      "/uslugi/vzroslym/urologiya-i-andrologiya/konsultatsiya-urologa-androloga/"
+    ],
+    [
+      "Урофлоуметрия",
+      "/uslugi/vzroslym/urologiya-i-andrologiya/urofloumetriya-spb/"
+    ],
+    [
+      "Обрезание крайней плоти (Циркумцизия). Хирургическая процедура.",
+      "/uslugi/vzroslym/urologiya-i-andrologiya/obrezanie-krayney-ploti/"
+    ],
+    [
+      "Цистоскопия (Фиброцистоскопия) у мужчин с консультация уролога",
+      "/uslugi/vzroslym/urologiya-i-andrologiya/tsistoskopiya-fibrotsistoskopiya/"
+    ],
+    [
+      "Женская Фиброцистоскопия с консультацией уролога или онкоуролога",
+      "/uslugi/vzroslym/urologiya-i-andrologiya/tsistoskopiya-fibrotsistoskopiya-zhenshchinam/"
+    ],
+    [
+      "Заболевания яичек",
+      "/uslugi/vzroslym/urologiya-i-andrologiya/zabolevaniya-yaichek/"
+    ],
+    [
+      "Мужское бесплодие",
+      "/uslugi/vzroslym/urologiya-i-andrologiya/muzhskoe-besplodie/"
+    ],
+    [
+      "Эректильная дисфункция",
+      "/uslugi/vzroslym/urologiya-i-andrologiya/erektilnaya-disfunktsiya/"
+    ],
+    [
+      "Простатит",
+      "/uslugi/vzroslym/urologiya-i-andrologiya/prostatit/"
+    ],
+    [
+      "Цистит: как распознать и предотвратить воспаление мочевого пузыря?",
+      "/uslugi/vzroslym/urologiya-i-andrologiya/tsistit/"
+    ],
+    [
+      "Лечение мочекаменной болезни и пиелонефрита: комплексный подход к здоровью почек",
+      "/uslugi/vzroslym/urologiya-i-andrologiya/mochekamennaya-bolezn/"
+    ],
+    [
+      "Цистостомия",
+      "/uslugi/vzroslym/urologiya-i-andrologiya/tsistostomiya-/"
+    ],
+    [
+      "Катетеризации мочевого пузыря",
+      "/uslugi/vzroslym/urologiya-i-andrologiya/kateterizatsii-mochevogo-puzyrya/"
+    ],
+    [
+      "Уретроскопия с использованием гибкого уретроскопа",
+      "/uslugi/vzroslym/urologiya-i-andrologiya/uretroskopiya-s-ispolzovaniem-uretroskopa/"
+    ],
+    [
+      "Массаж предстательной железы (забор секрета простаты)",
+      "/uslugi/vzroslym/urologiya-i-andrologiya/massazh-predstatelnoy-zhelezy/"
+    ]
+  ],
+  "onkologiya": [
+    [
+      "Трижды негативный рак молочной железы",
+      "/uslugi/vzroslym/onkologiya/onkomammologiya/rak-molochnoy-zhelezy/"
+    ],
+    [
+      "Дольковый рак молочной железы",
+      "/uslugi/vzroslym/onkologiya/onkomammologiya/dolkovyy-rak-molochnoy-zhelezy/"
+    ],
+    [
+      "Протоковый рак молочной железы",
+      "/uslugi/vzroslym/onkologiya/onkomammologiya/protokovyy-rak-molochnoy-zhelezy/"
+    ],
+    [
+      "Плоскоклеточный рак кожи",
+      "/uslugi/vzroslym/onkologiya/onkodermatologiya/ploskokletochnyy-rak-kozhi/"
+    ],
+    [
+      "Базальноклеточный рак кожи",
+      "/uslugi/vzroslym/onkologiya/onkodermatologiya/bazalnokletochnyy-rak-kozhi/"
+    ],
+    [
+      "Меланома",
+      "/uslugi/vzroslym/onkologiya/onkodermatologiya/melanoma/"
+    ],
+    [
+      "Рак почек",
+      "/uslugi/vzroslym/onkologiya/onkourologiya/rak-pochek/"
+    ],
+    [
+      "Рак мочевого пузыря",
+      "/uslugi/vzroslym/onkologiya/onkourologiya/rak-mochevogo-puzyrya/"
+    ],
+    [
+      "Рак предстательной железы",
+      "/uslugi/vzroslym/onkologiya/onkourologiya/rak-predstatelnoy-zhelezy/"
+    ],
+    [
+      "Лекарственное лечение опухолей (химиотерапия)",
+      "/uslugi/vzroslym/onkologiya/khimioterapiya/"
+    ]
+  ]
+}

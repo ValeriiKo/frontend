@@ -1,0 +1,14 @@
+{
+  "name": "veronamed-research-site",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "python3 build_site.py && astro dev",
+    "build": "python3 build_site.py && astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "^6.0.0"
+  }
+}

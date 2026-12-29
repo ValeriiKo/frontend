@@ -1,0 +1,82 @@
+[
+  {
+    "title": "Консультация трихолога и цифровая трихоскопия",
+    "category": "Трихология",
+    "url": "https://verona-med.ru/sale/konsultatsiya-trikhologa-tsifrovaya-trikhoskopiya-kozhi-golovy-22-za-4500-r/",
+    "start": "2026-05-01",
+    "end": "2026-09-30",
+    "price": "4 500 ₽",
+    "old_price": "",
+    "source_title": "Консультация трихолога+цифровая трихоскопия кожи головы - 22 % за 4500 р."
+  },
+  {
+    "title": "Консультация маммолога-онколога и УЗИ",
+    "category": "Маммология",
+    "url": "/aktsii/konsultatsiya-mammologa-onkologa-uzi/",
+    "start": "2026-05-01",
+    "end": "2026-09-30",
+    "price": "5000 ₽",
+    "old_price": "6500 ₽",
+    "source_title": "Консультация маммолога-онколога+УЗИ- 24 %"
+  },
+  {
+    "title": "Биоимплантация сустава",
+    "category": "Травматология",
+    "url": "https://verona-med.ru/sale/bioimplant-sustava-vmesto-endoprotezirovaniya/",
+    "start": "2026-04-01",
+    "end": "2026-09-30",
+    "price": "70 000 ₽",
+    "old_price": "140 000 ₽",
+    "source_title": "Биоимплант сустава вместо эндопротезирования"
+  },
+  {
+    "title": "Фиброцистоскопия и консультация онкоуролога",
+    "category": "Урология",
+    "url": "https://verona-med.ru/sale/fibrotsistoskopiya-bez-boli-ot-9890-r-priem-onkourologa-0r/",
+    "start": "2025-12-01",
+    "end": "2026-09-30",
+    "price": "от 9 890 ₽",
+    "old_price": "11000 ₽",
+    "source_title": "Фиброцистоскопия без боли - от 9890 р, прием онкоуролога- 0р"
+  },
+  {
+    "title": "УЗИ при беременности",
+    "category": "Акушерство",
+    "url": "https://verona-med.ru/sale/uzi-po-beremennosti-vse-trimestry-ekspertiza-klinika-veronamed-metro-ozerki/",
+    "start": "2025-12-01",
+    "end": "2026-09-30",
+    "price": "от 3190 ₽",
+    "old_price": "от 4 000 ₽",
+    "source_title": "УЗИ по беременности все триместры. Экспертиза! Клиника \"ВеронаМед\" метро Озерки"
+  },
+  {
+    "title": "Консультация сосудистого хирурга и УЗИ брахиоцефальных сосудов",
+    "category": "Сосудистая хирургия",
+    "url": "https://verona-med.ru/sale/konsultatsiya-vracha-serdechno-sosudistogo-khirurga-uzi-brakheotsefalnykh-sosudov/",
+    "start": "2025-12-01",
+    "end": "2026-09-30",
+    "price": "4000 ₽",
+    "old_price": "4800 ₽",
+    "source_title": "Консультация врача - сердечно-сосудистого хирурга + УЗИ брахеоцефальных сосудов"
+  },
+  {
+    "title": "Консультация флеболога или сосудистого хирурга и УЗИ вен",
+    "category": "Флебология",
+    "url": "https://verona-med.ru/sale/konsultatsiya-flebologa-ili-sosudistogo-khirurga-uzi-ven/",
+    "start": "2025-12-01",
+    "end": "2026-09-30",
+    "price": "4000 ₽",
+    "old_price": "5500 ₽",
+    "source_title": "Консультация флеболога или сосудистого хирурга + УЗИ вен"
+  },
+  {
+    "title": "Консультация гинеколога и УЗИ органов малого таза",
+    "category": "Гинекология",
+    "url": "https://verona-med.ru/sale/konsultatsiya-ginekologa-uzi-organov-malogo-taza-4600r/",
+    "start": "2025-11-01",
+    "end": "2026-09-30",
+    "price": "4600 ₽",
+    "old_price": "",
+    "source_title": "Консультация гинеколога + УЗИ органов малого таза - 4600р."
+  }
+]
